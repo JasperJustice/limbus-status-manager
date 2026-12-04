@@ -1,0 +1,14 @@
+{
+  "name": "Limbus Status Manager",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Jasper",
+  "description": "Manage Limbus Company status effects, Potency, and Count.",
+  "action": {
+    "title": "Status Manager",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "width": 400,
+    "height": 600
+  }
+}

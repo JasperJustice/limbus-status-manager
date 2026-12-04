@@ -1,0 +1,163 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #202124;
+  color: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin-bottom: 6px;
+  color: #e0bd79;
+}
+
+header p {
+  color: #aaaaaa;
+  margin-top: 0;
+}
+
+.panel {
+  background: #2b2c30;
+  border: 1px solid #45464c;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  color: #e0bd79;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 13px;
+  color: #cccccc;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 10px;
+  background: #1d1e21;
+  color: #eeeeee;
+  border: 1px solid #55565c;
+  border-radius: 5px;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.input-row > div {
+  flex: 1;
+}
+
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 16px;
+  background: #a8874c;
+  color: #171717;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c5a366;
+}
+
+.status-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.status-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.status-details h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.status-details p {
+  margin: 4px 0;
+}
+
+.preview-panel ul {
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+.preview-panel li {
+  margin-bottom: 6px;
+}
+
+.preview-notice {
+  color: #d6b777;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+#connection-status {
+  text-align: center;
+  color: #8fc58f;
+  font-size: 12px;
+}
+
+
+/* Shield Manager */
+
+#shield-current {
+  padding: 12px;
+  margin: 10px 0 18px;
+  background: #1d1e21;
+  border: 1px solid #55565c;
+  border-radius: 5px;
+  color: #e0bd79;
+  font-weight: bold;
+  text-align: center;
+}
+
+.panel h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #cccccc;
+  font-size: 15px;
+}
+
+.input-hint {
+  color: #aaaaaa;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+#shield-result {
+  color: #e0bd79;
+  font-size: 13px;
+  margin-top: 12px;
+}
